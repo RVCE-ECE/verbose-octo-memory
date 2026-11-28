@@ -5,7 +5,7 @@
 
 project:
   title: "Dead-Time PWM Controller"
-  author: "Vishwanatha KM, Phaneeswar T, V Jayakrishna, Monica S,Shylashree N,RVCollege of Engineering"
+  author: "Vishwanatha KM, Phaneeswar T, V Jayakrishna, Monica S,Shylashree N, RVCollege of Engineering"
   discord: ""
   description: "Dead-time PWM controller with shadow registers"
   language: "Verilog"
